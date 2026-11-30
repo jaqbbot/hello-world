@@ -289,6 +289,24 @@
       "text": "No dobra…",
       "seconds": 0.78,
       "bytes": 34468
+    },
+    "21_mysle": {
+      "file": "21_mysle.wav",
+      "text": "Myślę…",
+      "seconds": 0.86,
+      "bytes": 37976
+    },
+    "21_jeszcze": {
+      "file": "21_jeszcze.wav",
+      "text": "Jeszcze chwilka…",
+      "seconds": 0.94,
+      "bytes": 41332
+    },
+    "21_pracuje": {
+      "file": "21_pracuje.wav",
+      "text": "Nadal nad tym pracuję…",
+      "seconds": 1.32,
+      "bytes": 58302
     }
   },
   "polished": {
