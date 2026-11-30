@@ -1,0 +1,270 @@
+{
+  "voice": "Chatterbox-Multilingual.pl-PL.Male",
+  "language": "pl-PL",
+  "engine": "nvidia/chatterbox-multilingual-tts via grpc.nvcf.nvidia.com",
+  "function_id": "ddacc747-1269-4fab-bfd9-8f593dead106",
+  "sample_rate_hz": 22050,
+  "channels": 1,
+  "sample_width_bits": 16,
+  "generated_at": "2026-11-30T11:45:12+00:00",
+  "phrases": {
+    "00_powitanie": {
+      "file": "00_powitanie.wav",
+      "text": "Hej, tu Jot 1.",
+      "seconds": 1.85,
+      "bytes": 81586
+    },
+    "00_menu_wstep": {
+      "file": "00_menu_wstep.wav",
+      "text": "Menu.",
+      "seconds": 0.81,
+      "bytes": 35722
+    },
+    "00_menu_1": {
+      "file": "00_menu_1.wav",
+      "text": "Naciśnij jeden, aby przekazać zadanie.",
+      "seconds": 2.29,
+      "bytes": 100990
+    },
+    "00_menu_2": {
+      "file": "00_menu_2.wav",
+      "text": "Naciśnij dwa, aby porozmawiać.",
+      "seconds": 2.29,
+      "bytes": 100990
+    },
+    "00_menu_3": {
+      "file": "00_menu_3.wav",
+      "text": "Naciśnij trzy, aby usłyszeć status.",
+      "seconds": 2.37,
+      "bytes": 104518
+    },
+    "00_menu_powtorka": {
+      "file": "00_menu_powtorka.wav",
+      "text": "Naciśnij jeden, dwa albo trzy.",
+      "seconds": 2.01,
+      "bytes": 88642
+    },
+    "00_menu_pelne": {
+      "file": "00_menu_pelne.wav",
+      "text": "Hej, tu Jot 1. Naciśnij jeden, aby przekazać zadanie. Dwa, aby porozmawiać. Trzy, aby usłyszeć status.",
+      "seconds": 7.13,
+      "bytes": 314434
+    },
+    "10_wybor_zadanie": {
+      "file": "10_wybor_zadanie.wav",
+      "text": "Wybrano zadanie. Po sygnale proszę podać treść.",
+      "seconds": 3.05,
+      "bytes": 134506
+    },
+    "10_wybor_rozmowa": {
+      "file": "10_wybor_rozmowa.wav",
+      "text": "Wybrano rozmowę. Słucham.",
+      "seconds": 2.05,
+      "bytes": 90406
+    },
+    "10_wybor_status": {
+      "file": "10_wybor_status.wav",
+      "text": "Wybrano status. Chwilę, sprawdzam.",
+      "seconds": 2.57,
+      "bytes": 113338
+    },
+    "10_potwierdzam": {
+      "file": "10_potwierdzam.wav",
+      "text": "Potwierdzam.",
+      "seconds": 1.17,
+      "bytes": 51598
+    },
+    "10_gotowe": {
+      "file": "10_gotowe.wav",
+      "text": "Gotowe.",
+      "seconds": 0.89,
+      "bytes": 39250
+    },
+    "10_anulowano": {
+      "file": "10_anulowano.wav",
+      "text": "Anulowano.",
+      "seconds": 0.57,
+      "bytes": 25138
+    },
+    "10_tak": {
+      "file": "10_tak.wav",
+      "text": "Tak.",
+      "seconds": 0.61,
+      "bytes": 26902
+    },
+    "10_nie": {
+      "file": "10_nie.wav",
+      "text": "Nie.",
+      "seconds": 0.49,
+      "bytes": 21610
+    },
+    "20_chwila": {
+      "file": "20_chwila.wav",
+      "text": "Chwilę.",
+      "seconds": 1.45,
+      "bytes": 63946
+    },
+    "20_chwila_dluzej": {
+      "file": "20_chwila_dluzej.wav",
+      "text": "Jeszcze chwilę, sprawdzam.",
+      "seconds": 1.69,
+      "bytes": 74530
+    },
+    "20_analizuje": {
+      "file": "20_analizuje.wav",
+      "text": "Analizuję.",
+      "seconds": 1.37,
+      "bytes": 60418
+    },
+    "20_juz_wiem": {
+      "file": "20_juz_wiem.wav",
+      "text": "Już wiem.",
+      "seconds": 0.93,
+      "bytes": 41014
+    },
+    "30_nie_slychac": {
+      "file": "30_nie_slychac.wav",
+      "text": "Nie było słychać. Proszę powtórzyć.",
+      "seconds": 2.57,
+      "bytes": 113338
+    },
+    "30_nie_slychac_2": {
+      "file": "30_nie_slychac_2.wav",
+      "text": "Nadal nie słyszę. Spróbujmy jeszcze raz.",
+      "seconds": 2.45,
+      "bytes": 108046
+    },
+    "30_zly_ton": {
+      "file": "30_zly_ton.wav",
+      "text": "Ten ton nie jest w menu. Naciśnij jeden, dwa albo trzy.",
+      "seconds": 3.61,
+      "bytes": 159202
+    },
+    "30_zly_ton_2": {
+      "file": "30_zly_ton_2.wav",
+      "text": "Nie rozpoznaję wyboru. Kończę połączenie. Do usłyszenia.",
+      "seconds": 3.49,
+      "bytes": 153910
+    },
+    "30_brak_tresci": {
+      "file": "30_brak_tresci.wav",
+      "text": "Nie podano treści zadania. Kończę połączenie.",
+      "seconds": 2.81,
+      "bytes": 123922
+    },
+    "30_blad_ogolny": {
+      "file": "30_blad_ogolny.wav",
+      "text": "Wystąpił błąd. Spróbuj ponownie później.",
+      "seconds": 2.61,
+      "bytes": 115102
+    },
+    "30_blad_sieci": {
+      "file": "30_blad_sieci.wav",
+      "text": "Brak połączenia z siecią. Działam w trybie ograniczonym.",
+      "seconds": 3.57,
+      "bytes": 157438
+    },
+    "30_blad_mowy": {
+      "file": "30_blad_mowy.wav",
+      "text": "Nie udało się rozpoznać mowy. Proszę powtórzyć wolniej.",
+      "seconds": 3.09,
+      "bytes": 136270
+    },
+    "30_blad_llm": {
+      "file": "30_blad_llm.wav",
+      "text": "Nie udało się uzyskać odpowiedzi. Spróbuj jeszcze raz.",
+      "seconds": 3.09,
+      "bytes": 136270
+    },
+    "40_status_wstep": {
+      "file": "40_status_wstep.wav",
+      "text": "Status.",
+      "seconds": 0.97,
+      "bytes": 42778
+    },
+    "40_status_ok": {
+      "file": "40_status_ok.wav",
+      "text": "Wszystkie usługi działają.",
+      "seconds": 1.77,
+      "bytes": 78058
+    },
+    "40_status_czesciowo": {
+      "file": "40_status_czesciowo.wav",
+      "text": "Część usług nie odpowiada.",
+      "seconds": 1.85,
+      "bytes": 81586
+    },
+    "40_status_awaria": {
+      "file": "40_status_awaria.wav",
+      "text": "Usługi nie odpowiadają.",
+      "seconds": 1.85,
+      "bytes": 81586
+    },
+    "40_status_koniec": {
+      "file": "40_status_koniec.wav",
+      "text": "Koniec statusu.",
+      "seconds": 1.41,
+      "bytes": 62182
+    },
+    "40_status_modem": {
+      "file": "40_status_modem.wav",
+      "text": "Modem pracuje poprawnie.",
+      "seconds": 1.69,
+      "bytes": 74530
+    },
+    "40_status_siec": {
+      "file": "40_status_siec.wav",
+      "text": "Sieć jest dostępna.",
+      "seconds": 1.45,
+      "bytes": 63946
+    },
+    "40_status_brak_sieci": {
+      "file": "40_status_brak_sieci.wav",
+      "text": "Brak sieci.",
+      "seconds": 1.01,
+      "bytes": 44542
+    },
+    "50_do_uslyszenia": {
+      "file": "50_do_uslyszenia.wav",
+      "text": "Do usłyszenia.",
+      "seconds": 1.41,
+      "bytes": 62182
+    },
+    "50_dziekuje": {
+      "file": "50_dziekuje.wav",
+      "text": "Dziękuję za rozmowę. Do usłyszenia.",
+      "seconds": 2.49,
+      "bytes": 109810
+    },
+    "50_rozlaczam": {
+      "file": "50_rozlaczam.wav",
+      "text": "Rozłączam.",
+      "seconds": 1.37,
+      "bytes": 60418
+    },
+    "50_przepraszam": {
+      "file": "50_przepraszam.wav",
+      "text": "Przepraszam, nie mogę teraz rozmawiać.",
+      "seconds": 2.37,
+      "bytes": 104518
+    },
+    "60_dobra": {
+      "file": "60_dobra.wav",
+      "text": "Dobra.",
+      "seconds": 1.05,
+      "bytes": 46306
+    },
+    "60_jasne": {
+      "file": "60_jasne.wav",
+      "text": "Jasne.",
+      "seconds": 0.85,
+      "bytes": 37486
+    },
+    "60_rozumiem": {
+      "file": "60_rozumiem.wav",
+      "text": "Rozumiem.",
+      "seconds": 1.65,
+      "bytes": 72766
+    }
+  }
+}
