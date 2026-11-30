@@ -265,6 +265,36 @@
       "text": "Rozumiem.",
       "seconds": 0.82,
       "bytes": 36350
+    },
+    "70_yyy": {
+      "file": "70_yyy.wav",
+      "text": "Yyy…",
+      "seconds": 0.56,
+      "bytes": 24766
+    },
+    "70_eee": {
+      "file": "70_eee.wav",
+      "text": "Eee…",
+      "seconds": 0.72,
+      "bytes": 31826
+    },
+    "70_hmm": {
+      "file": "70_hmm.wav",
+      "text": "Hmm…",
+      "seconds": 0.48,
+      "bytes": 21238
+    },
+    "70_no": {
+      "file": "70_no.wav",
+      "text": "No…",
+      "seconds": 0.44,
+      "bytes": 19472
+    },
+    "70_nodobra": {
+      "file": "70_nodobra.wav",
+      "text": "No dobra…",
+      "seconds": 0.78,
+      "bytes": 34468
     }
   },
   "polished": {
