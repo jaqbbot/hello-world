@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hello, World!</title>
+<title>Kot i pies</title>
 <style>
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
-  html, body { height: 100%; margin: 0; }
+  html, body { min-height: 100%; margin: 0; }
   body {
     display: grid;
     place-items: center;
@@ -18,36 +18,38 @@
     padding: 24px;
   }
   .card {
-    padding: 48px 56px;
+    padding: 32px;
     border-radius: 20px;
     background: rgba(255,255,255,0.04);
     border: 1px solid rgba(255,255,255,0.10);
-    backdrop-filter: blur(8px);
     box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+    max-width: 900px;
+    width: 100%;
   }
   h1 {
-    margin: 0 0 12px;
-    font-size: clamp(32px, 7vw, 64px);
+    margin: 0 0 20px;
+    font-size: clamp(28px, 6vw, 48px);
     letter-spacing: -0.02em;
     background: linear-gradient(90deg, #7dd3fc, #a78bfa 60%, #f472b6);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
   }
-  p { margin: 0; color: #9fb0cc; font-size: 15px; line-height: 1.6; }
-  code { color: #c4b5fd; }
-  .dot {
-    display: inline-block; width: 7px; height: 7px; border-radius: 50%;
-    background: #34d399; margin-right: 7px; vertical-align: middle;
-    box-shadow: 0 0 10px #34d399;
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.45);
   }
+  p { margin: 18px 0 0; color: #9fb0cc; font-size: 14px; line-height: 1.6; }
 </style>
 </head>
 <body>
   <main class="card">
-    <h1>Hello, World!</h1>
-    <p><span class="dot"></span>Strona działa — serwowana lokalnie na <code>Python http.server</code>.</p>
-    <p>Plik: <code>/home/jakub/sites/hello-world/index.html</code></p>
+    <h1>Kot i pies</h1>
+    <img src="assets/kot-i-pies.png" alt="Ilustracja kota i psa siedzących obok siebie" width="1800" height="1200">
+    <p>Obrazek wygenerowany na potrzeby tej strony.</p>
   </main>
 </body>
 </html>

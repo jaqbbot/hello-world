@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8ee"/>
+      <stop offset="1" stop-color="#ffe1bd"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#fffdf8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#fffdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8a5a2b" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#8a5a2b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="600" cy="340" r="430" fill="url(#glow)"/>
+  <circle cx="600" cy="760" r="520" fill="#ffd9a8" opacity="0.55"/>
+
+  <!-- podloze -->
+  <ellipse cx="420" cy="722" rx="190" ry="34" fill="url(#shadow)"/>
+  <ellipse cx="782" cy="726" rx="200" ry="36" fill="url(#shadow)"/>
+
+  <!-- ================= KOT ================= -->
+  <g>
+    <!-- ogon -->
+    <path d="M 338 686 C 262 706 206 682 198 636 C 193 606 208 586 228 588"
+          fill="none" stroke="#e59233" stroke-width="34" stroke-linecap="round"/>
+    <path d="M 338 686 C 262 706 206 682 198 636 C 193 606 208 586 228 588"
+          fill="none" stroke="#f2a747" stroke-width="20" stroke-linecap="round"/>
+
+    <!-- cialo -->
+    <ellipse cx="420" cy="578" rx="134" ry="148" fill="#f0a04b"/>
+    <ellipse cx="420" cy="624" rx="80" ry="106" fill="#ffe6c9"/>
+    <!-- lapki -->
+    <ellipse cx="376" cy="706" rx="44" ry="27" fill="#f7b566"/>
+    <ellipse cx="464" cy="706" rx="44" ry="27" fill="#f7b566"/>
+    <path d="M 360 706 l 0 16 M 376 706 l 0 18 M 392 706 l 0 16" stroke="#d98a33" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+    <path d="M 448 706 l 0 16 M 464 706 l 0 18 M 480 706 l 0 16" stroke="#d98a33" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+
+    <!-- paski na ciele -->
+    <path d="M 318 540 q 22 16 14 40" fill="none" stroke="#d97b28" stroke-width="12" stroke-linecap="round" opacity="0.55"/>
+    <path d="M 522 540 q -22 16 -14 40" fill="none" stroke="#d97b28" stroke-width="12" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- uszy -->
+    <path d="M 336 282 L 312 166 L 416 246 Z" fill="#f0a04b"/>
+    <path d="M 504 282 L 528 166 L 424 246 Z" fill="#f0a04b"/>
+    <path d="M 348 268 L 335 197 L 396 249 Z" fill="#ffb3a0"/>
+    <path d="M 492 268 L 505 197 L 444 249 Z" fill="#ffb3a0"/>
+
+    <!-- glowa -->
+    <circle cx="420" cy="356" r="120" fill="#f0a04b"/>
+    <path d="M 404 244 q 6 26 -2 44" fill="none" stroke="#d97b28" stroke-width="9" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 420 238 q 0 28 0 50" fill="none" stroke="#d97b28" stroke-width="9" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 436 244 q -6 26 2 44" fill="none" stroke="#d97b28" stroke-width="9" stroke-linecap="round" opacity="0.6"/>
+    <ellipse cx="420" cy="404" rx="76" ry="58" fill="#ffe6c9"/>
+
+    <!-- oczy -->
+    <ellipse cx="378" cy="348" rx="18" ry="22" fill="#2f2b30"/>
+    <ellipse cx="462" cy="348" rx="18" ry="22" fill="#2f2b30"/>
+    <circle cx="384" cy="340" r="6.5" fill="#ffffff" opacity="0.95"/>
+    <circle cx="468" cy="340" r="6.5" fill="#ffffff" opacity="0.95"/>
+    <circle cx="373" cy="357" r="3.5" fill="#ffffff" opacity="0.6"/>
+    <circle cx="457" cy="357" r="3.5" fill="#ffffff" opacity="0.6"/>
+
+    <!-- nosek i pyszczek -->
+    <path d="M 408 396 L 432 396 Q 420 412 420 414 Q 420 412 408 396 Z" fill="#ff8fa3"/>
+    <path d="M 420 414 L 420 424" stroke="#a5643c" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 420 424 q -12 14 -26 4" fill="none" stroke="#a5643c" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 420 424 q 12 14 26 4" fill="none" stroke="#a5643c" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- wasy -->
+    <g stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.85">
+      <path d="M 356 386 L 296 376"/>
+      <path d="M 356 402 L 294 404"/>
+      <path d="M 484 386 L 544 376"/>
+      <path d="M 484 402 L 546 404"/>
+    </g>
+  </g>
+
+  <!-- ================= PIES ================= -->
+  <g>
+    <!-- ogon -->
+    <path d="M 892 676 C 960 656 990 598 968 552" fill="none" stroke="#95603c" stroke-width="34" stroke-linecap="round"/>
+
+    <!-- cialo -->
+    <ellipse cx="782" cy="582" rx="150" ry="152" fill="#a9714b"/>
+    <ellipse cx="782" cy="632" rx="92" ry="106" fill="#e8cdaa"/>
+    <!-- lapki -->
+    <ellipse cx="734" cy="710" rx="48" ry="28" fill="#bb8054"/>
+    <ellipse cx="830" cy="710" rx="48" ry="28" fill="#bb8054"/>
+    <path d="M 716 710 l 0 16 M 734 710 l 0 18 M 752 710 l 0 16" stroke="#8f5c37" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+    <path d="M 812 710 l 0 16 M 830 710 l 0 18 M 848 710 l 0 16" stroke="#8f5c37" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- uszy -->
+    <path d="M 706 306 C 646 324 618 404 640 470 C 658 504 700 494 708 452 C 714 402 714 344 706 306 Z" fill="#8a5a3a"/>
+    <path d="M 858 306 C 918 324 946 404 924 470 C 906 504 864 494 856 452 C 850 402 850 344 858 306 Z" fill="#8a5a3a"/>
+
+    <!-- glowa -->
+    <circle cx="782" cy="362" r="124" fill="#a9714b"/>
+
+    <!-- oczy -->
+    <circle cx="736" cy="330" r="16" fill="#2f2b30"/>
+    <circle cx="828" cy="330" r="16" fill="#2f2b30"/>
+    <circle cx="741" cy="324" r="5.5" fill="#ffffff" opacity="0.95"/>
+    <circle cx="833" cy="324" r="5.5" fill="#ffffff" opacity="0.95"/>
+
+    <!-- brewki -->
+    <path d="M 720 296 q 16 -12 32 -2" fill="none" stroke="#7c4c2e" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 844 296 q -16 -12 -32 -2" fill="none" stroke="#7c4c2e" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- pysk -->
+    <ellipse cx="782" cy="412" rx="80" ry="62" fill="#e8cdaa"/>
+    <ellipse cx="782" cy="376" rx="27" ry="21" fill="#3a2a21"/>
+    <ellipse cx="773" cy="369" rx="8" ry="5" fill="#6d5a4d" opacity="0.8"/>
+    <path d="M 782 396 L 782 412" stroke="#a5773f" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 782 412 q -16 18 -34 2" fill="none" stroke="#a5773f" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 782 412 q 16 18 34 2" fill="none" stroke="#a5773f" stroke-width="5" stroke-linecap="round"/>
+    <!-- jezyk -->
+    <path d="M 766 428 q 16 -6 32 0 q -2 30 -16 30 q -14 0 -16 -30 z" fill="#f4869b"/>
+    <path d="M 782 434 L 782 452" stroke="#d9637c" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- obroza -->
+    <path d="M 690 462 Q 782 512 874 462" fill="none" stroke="#e0455e" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="782" cy="500" r="14" fill="#ffd166" stroke="#e0a92e" stroke-width="4"/>
+  </g>
+
+  <!-- serduszko -->
+  <path d="M 604 214 c -14 -22 -50 -14 -50 16 c 0 24 30 42 50 56 c 20 -14 50 -32 50 -56 c 0 -30 -36 -38 -50 -16 z"
+        fill="#ff7f9c" opacity="0.9"/>
+</svg>
